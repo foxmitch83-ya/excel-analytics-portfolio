@@ -1,0 +1,52 @@
+Date,Store Name,Region,Product,Units Sold,Unit Price,Total Revenue,Commission
+2025-04-01 00:00:00,Mattress Hub,West,Innerspring,23,1100,25300,1265
+2025-04-02 00:00:00,Dreamland Beds,West,Hybrid,20,800,16000,800
+2025-04-03 00:00:00,Zzz Factory,East,Gel Mattress,5,1100,5500,275
+2025-04-04 00:00:00,SleepSmart,West,Innerspring,18,700,12600,630
+2025-04-05 00:00:00,Dreamland Beds,North,Memory Foam,23,1100,25300,1265
+2025-04-06 00:00:00,Dreamland Beds,North,Innerspring,26,700,18200,910
+2025-04-07 00:00:00,Snooze Center,East,Hybrid,8,1100,8800,440
+2025-04-08 00:00:00,Dreamland Beds,West,Memory Foam,16,950,15200,760
+2025-04-09 00:00:00,Zzz Factory,East,Hybrid,23,950,21850,1092.5
+2025-04-10 00:00:00,Mattress Hub,South,Innerspring,23,1100,25300,1265
+2025-04-11 00:00:00,Snooze Center,North,Water,15,1100,16500,825
+2025-04-12 00:00:00,Zzz Factory,East,Gel Mattress,29,800,23200,1160
+2025-04-13 00:00:00,Dreamland Beds,South,Water,29,800,23200,1160
+2025-04-14 00:00:00,SleepSmart,East,Water,7,950,6650,332.5
+2025-04-15 00:00:00,Mattress Hub,West,Water,20,1100,22000,1100
+2025-04-16 00:00:00,Zzz Factory,North,Hybrid,10,1100,11000,550
+2025-04-17 00:00:00,Mattress Hub,South,Gel Mattress,21,800,16800,840
+2025-04-18 00:00:00,Snooze Center,East,Hybrid,24,950,22800,1140
+2025-04-19 00:00:00,Snooze Center,North,Innerspring,25,1100,27500,1375
+2025-04-20 00:00:00,Mattress Hub,South,Hybrid,16,1200,19200,960
+2025-04-21 00:00:00,SleepSmart,East,Water,24,1100,26400,1320
+2025-04-22 00:00:00,SleepSmart,East,Innerspring,15,1200,18000,900
+2025-04-23 00:00:00,Dreamland Beds,West,Innerspring,27,950,25650,1282.5
+2025-04-24 00:00:00,Zzz Factory,West,Hybrid,28,800,22400,1120
+2025-04-25 00:00:00,Zzz Factory,East,Water,24,950,22800,1140
+2025-04-26 00:00:00,Snooze Center,West,Gel Mattress,20,1200,24000,1200
+2025-04-27 00:00:00,SleepSmart,East,Gel Mattress,11,700,7700,385
+2025-04-28 00:00:00,Snooze Center,South,Hybrid,8,1200,9600,480
+2025-04-29 00:00:00,SleepSmart,South,Innerspring,12,800,9600,480
+2025-04-30 00:00:00,Dreamland Beds,South,Water,5,800,4000,200
+2025-05-01 00:00:00,Zzz Factory,North,Memory Foam,27,950,25650,1282.5
+2025-05-02 00:00:00,Mattress Hub,East,Hybrid,14,1100,15400,770
+2025-05-03 00:00:00,Zzz Factory,West,Innerspring,7,950,6650,332.5
+2025-05-04 00:00:00,SleepSmart,South,Gel Mattress,18,1100,19800,990
+2025-05-05 00:00:00,Dreamland Beds,West,Innerspring,15,950,14250,712.5
+2025-05-06 00:00:00,SleepSmart,North,Memory Foam,10,950,9500,475
+2025-05-07 00:00:00,Zzz Factory,North,Hybrid,30,800,24000,1200
+2025-05-08 00:00:00,Zzz Factory,East,Water,9,1200,10800,540
+2025-05-09 00:00:00,Snooze Center,West,Hybrid,23,1200,27600,1380
+2025-05-10 00:00:00,SleepSmart,West,Memory Foam,16,1100,17600,880
+2025-05-11 00:00:00,Mattress Hub,East,Hybrid,10,1100,11000,550
+2025-05-12 00:00:00,Mattress Hub,North,Hybrid,28,800,22400,1120
+2025-05-13 00:00:00,SleepSmart,East,Innerspring,10,800,8000,400
+2025-05-14 00:00:00,Snooze Center,North,Hybrid,22,800,17600,880
+2025-05-15 00:00:00,Dreamland Beds,North,Gel Mattress,20,950,19000,950
+2025-05-16 00:00:00,Snooze Center,East,Hybrid,19,800,15200,760
+2025-05-17 00:00:00,Mattress Hub,South,Water,9,1200,10800,540
+2025-05-18 00:00:00,SleepSmart,East,Water,11,700,7700,385
+2025-05-19 00:00:00,Zzz Factory,South,Innerspring,10,1100,11000,550
+2025-05-20 00:00:00,Snooze Center,North,Hybrid,15,1100,16500,825
+,,,,878,48850,843500,42175
