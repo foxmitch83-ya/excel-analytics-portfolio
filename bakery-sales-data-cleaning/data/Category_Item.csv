@@ -1,0 +1,23 @@
+Category_ ID,Category,Item_ID,Item,Price,Quantity,Total Sales,In Stock,Freshly Baked,Popular Item,,In Stock?,Freshly Baked?,In stock AND Freshly Baked?,Expensive OR Popular?,NOT Popular?,Nested IF,Nested IF/AND
+2001,Cupcakes/Muffins,3001,Chocolate Cupcake,5,25,125,No,No,No,,Out Of Stock,Not Fresh,False,False,,Average Seller,Not Ready
+2002,Delicacies,3002,Tiramisu,11,16,176,No,No,No,,Out Of Stock,Not Fresh,False,True,,Average Seller,Not Ready
+2002,Delicacies,3003,Baklava,25,2,50,Yes,Yes,Yes,,Available,Fresh,True,True,,Low Seller,Fresh and Ready
+2004,Cakes,3004,Cheesecake,25,11,275,No,No,Yes,,Out Of Stock,Not Fresh,False,True,,Top Seller,Not Ready
+2005,Cookies,3005,Peanut Butter,3,100,300,Yes,No,Yes,,Available,Not Fresh,False,True,,Top Seller,Not Ready
+2005,Cookies,3006,Oatmeal Raisin,3,100,300,No,No,No,,Out Of Stock,Not Fresh,False,False,,Top Seller,Not Ready
+2004,Cakes,3007,Chocolate Cake,25,3,75,Yes,Yes,Yes,,Available,Fresh,True,True,,Low Seller,Fresh and Ready
+2004,Cakes,3008,Red Velvet Cake,25,1,25,Yes,Yes,No,,Available,Fresh,True,True,,Low Seller,Fresh and Ready
+2006,Themed Desserts,3009,Unicorn Cake Pop,7,10,70,Yes,Yes,Yes,,Available,Fresh,True,True,,Low Seller,Fresh and Ready
+2006,Themed Desserts,3010,Dinosaur Cake Pop,7,10,70,Yes,No,Yes,,Available,Not Fresh,False,True,,Low Seller,Not Ready
+2004,Cakes,3011,Carrot Cake,25,12,300,No,No,Yes,,Out Of Stock,Not Fresh,False,True,,Top Seller,Not Ready
+2005,Cookies,3012,Chocolate Chip,3,100,300,Yes,Yes,No,,Available,Fresh,True,False,,Top Seller,Fresh and Ready
+2001,Cupcakes/Muffins,3013,Vanilla Cupcake,5,25,125,No,No,Yes,,Out Of Stock,Not Fresh,False,True,,Average Seller,Not Ready
+2002,Delicacies,3014,Eclair,8,20,160,No,No,No,,Out Of Stock,Not Fresh,False,True,,Average Seller,Not Ready
+2001,Cupcakes/Muffins,3015,Blueberry Muffin,6,12,72,No,No,No,,Out Of Stock,Not Fresh,False,True,,Low Seller,Not Ready
+,,,,,,,,,,,,,,,,,
+SUMIF,Totals,,,,,,,,,,,,,,,,
+Cakes,675,,,,,,,,,,,,,,,,
+Cookies,900,,,,,,,,,,,,,,,,
+Delicacies,210,,,,,,,,,,,,,,,,
+Cupcakes/Muffins,197,,,,,,,,,,,,,,,,
+Themed Desserts,140,,,,,,,,,,,,,,,,
