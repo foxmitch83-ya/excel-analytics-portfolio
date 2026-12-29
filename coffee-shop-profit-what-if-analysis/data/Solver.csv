@@ -1,0 +1,5 @@
+Product,Selling Price,Cost per Unit,Max Capacity,Profit per Unit,Units to Sell,Total Profit
+Coffee,6.5,2,,4.5,2000,9000
+Pastries,3.5,1,200,2.5,200,500
+Sandwiches,6,2.5,500,3.5,500,1750
+Total,,,,,,11250

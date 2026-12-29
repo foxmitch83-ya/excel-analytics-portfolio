@@ -1,0 +1,13 @@
+,,,,,,,,
+,Scenario Summary,,,,,,,
+,,,Current Values:,6.5,6.75,7,7.5,8
+,,,,,,,,
+,Changing Cells:,,,,,,,
+,,Price_per_cup,7,6.5,6.75,7,7.5,8
+,,Supplies_for_Coffee,2500,2000,2000,2500,2800,3000
+,,Marketing,300,1000,200,300,400,500
+,Result Cells:,,,,,,,
+,,Total_Profit,6200,5000,6300,6200,6800,7500
+,Notes:  Current Values column represents values of changing cells at,,,,,,,
+,time Scenario Summary Report was created.  Changing cells for each,,,,,,,
+,scenario are highlighted in gray.,,,,,,,
