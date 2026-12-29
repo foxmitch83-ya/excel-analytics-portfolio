@@ -1,0 +1,501 @@
+Date,Store Location,Product Category,Product Name,Units Sold,Revenue ($),Inventory Remaining,Supplier Cost ($),Profit Margin ($)
+2025-01-07 00:00:00,Suburb,Home Goods,Vacuum Cleaner,16,4532.33,42,152,2100.33
+2024-10-05 00:00:00,Downtown,Home Goods,Toaster,17,2376.99,5,59,1373.99
+2024-10-20 00:00:00,Airport,Clothing,Sweater,18,11913.67,37,302,6477.67
+2025-01-27 00:00:00,Suburb,Clothing,Sneakers,10,1364.97,17,60,764.97
+2025-01-05 00:00:00,Suburb,Electronics,Smartwatch,1,168.77,20,86,82.77
+2025-01-12 00:00:00,Suburb,Home Goods,Coffee Maker,13,1556.2,33,49,919.2
+2024-12-08 00:00:00,Downtown,Home Goods,Coffee Maker,6,206.23,44,16,110.23
+2025-02-24 00:00:00,Downtown,Home Goods,Coffee Maker,19,10093.02,13,340,3633.02
+2025-02-23 00:00:00,Mall,Clothing,Jacket,3,1426.43,18,198,832.43
+2024-10-25 00:00:00,Downtown,Clothing,Jacket,20,13897.97,37,377,6357.97
+2025-02-23 00:00:00,Airport,Clothing,T-Shirt,2,226.11,4,59,108.11
+2025-01-09 00:00:00,Downtown,Electronics,Smartphone,14,10453.84,19,391,4979.84
+2024-12-07 00:00:00,Mall,Clothing,T-Shirt,11,580.02,29,22,338.02
+2024-10-02 00:00:00,Airport,Clothing,Sneakers,18,12556.98,0,327,6670.98
+2024-10-22 00:00:00,Mall,Home Goods,Coffee Maker,20,10570.98,48,300,4570.98
+2024-12-31 00:00:00,Suburb,Home Goods,Microwave,6,2805.9,1,284,1101.9
+2025-01-11 00:00:00,Airport,Clothing,Jeans,15,2797.31,43,112,1117.31
+2024-09-02 00:00:00,Airport,Electronics,Smartwatch,4,1628.85,20,195,848.85
+2025-02-16 00:00:00,Outlet,Clothing,Sneakers,12,2372.66,11,86,1340.66
+2024-11-25 00:00:00,Outlet,Clothing,T-Shirt,15,10125.06,43,430,3675.06
+2024-10-06 00:00:00,Airport,Electronics,Laptop,15,11330.98,8,397,5375.98
+2024-12-03 00:00:00,Airport,Electronics,Smartphone,12,2338.5,1,90,1258.5
+2024-11-17 00:00:00,Mall,Home Goods,Toaster,9,2751.82,21,173,1194.82
+2024-09-05 00:00:00,Mall,Clothing,T-Shirt,12,7290.24,4,296,3738.24
+2024-12-14 00:00:00,Airport,Clothing,Sneakers,16,9691.6,25,258,5563.6
+2025-02-22 00:00:00,Airport,Clothing,Jeans,2,892.54,27,284,324.54
+2024-11-12 00:00:00,Mall,Clothing,Jeans,14,1846.91,9,87,628.91
+2024-12-02 00:00:00,Outlet,Electronics,Headphones,3,2985.05,50,410,1755.05
+2025-01-20 00:00:00,Outlet,Electronics,Tablet,1,85.61,7,40,45.61
+2025-02-16 00:00:00,Airport,Electronics,Tablet,8,2974.02,33,185,1494.02
+2024-11-22 00:00:00,Airport,Clothing,Jacket,3,1009.21,27,177,478.21
+2024-10-26 00:00:00,Airport,Home Goods,Vacuum Cleaner,20,2721.35,22,60,1521.35
+2025-01-03 00:00:00,Downtown,Electronics,Tablet,10,2757.45,23,166,1097.45
+2025-02-20 00:00:00,Outlet,Home Goods,Blender,11,4419.28,6,206,2153.28
+2024-10-05 00:00:00,Outlet,Electronics,Headphones,15,11631.81,41,434,5121.81
+2024-10-25 00:00:00,Mall,Electronics,Smartwatch,16,6289.42,34,229,2625.42
+2024-09-03 00:00:00,Mall,Clothing,Jeans,1,879.89,4,357,522.89
+2025-02-22 00:00:00,Airport,Clothing,T-Shirt,14,8544.24,14,310,4204.24
+2024-12-28 00:00:00,Suburb,Home Goods,Microwave,18,5847.34,31,175,2697.34
+2024-12-24 00:00:00,Outlet,Home Goods,Microwave,8,824.78,19,66,296.78
+2024-11-22 00:00:00,Suburb,Electronics,Smartphone,11,10393.23,45,393,6070.23
+2024-10-10 00:00:00,Mall,Clothing,T-Shirt,1,735.2,23,432,303.2
+2024-09-06 00:00:00,Downtown,Electronics,Smartphone,2,2176.27,38,464,1248.27
+2024-11-09 00:00:00,Downtown,Home Goods,Blender,2,945.23,45,245,455.23
+2024-09-16 00:00:00,Suburb,Clothing,Sweater,19,6741.99,22,175,3416.99
+2024-10-22 00:00:00,Mall,Home Goods,Microwave,8,8224.45,33,429,4792.45
+2024-09-09 00:00:00,Outlet,Clothing,Sweater,17,7447.04,10,231,3520.04
+2024-11-29 00:00:00,Downtown,Electronics,Tablet,9,6313.68,5,359,3082.68
+2025-01-15 00:00:00,Mall,Electronics,Smartwatch,5,1349.04,34,115,774.04
+2025-02-11 00:00:00,Airport,Home Goods,Coffee Maker,13,10044.47,48,323,5845.47
+2024-09-18 00:00:00,Outlet,Electronics,Headphones,19,16290.17,13,361,9431.17
+2024-10-11 00:00:00,Airport,Home Goods,Toaster,1,922.5,11,398,524.5
+2024-12-11 00:00:00,Suburb,Electronics,Smartwatch,20,1046.53,44,27,506.53
+2024-09-27 00:00:00,Airport,Electronics,Headphones,4,1850.2,18,213,998.2
+2024-12-01 00:00:00,Mall,Electronics,Laptop,16,1237.95,21,32,725.95
+2025-01-10 00:00:00,Airport,Clothing,Jacket,10,4534.29,16,242,2114.29
+2024-10-15 00:00:00,Mall,Home Goods,Coffee Maker,9,10130.24,5,482,5792.24
+2024-10-08 00:00:00,Outlet,Clothing,Sneakers,3,2235.13,23,477,804.13
+2025-01-08 00:00:00,Outlet,Clothing,Jeans,1,483.45,37,217,266.45
+2025-01-04 00:00:00,Airport,Electronics,Laptop,5,2948.72,17,258,1658.72
+2025-02-28 00:00:00,Mall,Clothing,Sweater,2,770.28,36,225,320.28
+2024-10-04 00:00:00,Outlet,Electronics,Laptop,20,6904.04,16,183,3244.04
+2025-02-22 00:00:00,Mall,Clothing,T-Shirt,17,5100.67,14,167,2261.67
+2024-10-13 00:00:00,Mall,Home Goods,Vacuum Cleaner,3,1120.74,28,153,661.74
+2024-10-15 00:00:00,Airport,Clothing,T-Shirt,4,2657.5,34,268,1585.5
+2024-10-16 00:00:00,Downtown,Electronics,Tablet,4,873.45,22,92,505.45
+2025-01-28 00:00:00,Mall,Home Goods,Microwave,17,11439.05,11,348,5523.05
+2025-02-23 00:00:00,Airport,Clothing,Sneakers,1,34.7,39,22,12.7
+2025-01-02 00:00:00,Outlet,Clothing,Sneakers,13,3754.1,38,144,1882.1
+2024-10-25 00:00:00,Outlet,Electronics,Laptop,12,462.87,3,17,258.87
+2025-01-28 00:00:00,Airport,Clothing,Jeans,2,272.63,32,58,156.63
+2024-09-14 00:00:00,Airport,Electronics,Smartwatch,5,3675.83,37,445,1450.83
+2024-09-25 00:00:00,Downtown,Electronics,Smartphone,11,7893.12,10,307,4516.12
+2024-10-18 00:00:00,Outlet,Electronics,Smartphone,5,3003.3,14,393,1038.3
+2025-02-13 00:00:00,Airport,Clothing,Jacket,9,957.2,40,65,372.2
+2024-11-03 00:00:00,Airport,Home Goods,Blender,8,4764.97,17,385,1684.97
+2024-09-22 00:00:00,Airport,Clothing,Jeans,3,754.09,43,103,445.09
+2024-12-18 00:00:00,Airport,Clothing,Jacket,17,1801.71,9,67,662.71
+2025-02-14 00:00:00,Airport,Electronics,Laptop,3,2510.81,8,454,1148.81
+2024-12-02 00:00:00,Downtown,Home Goods,Toaster,8,5974.51,45,372,2998.51
+2024-11-14 00:00:00,Downtown,Clothing,Jeans,15,4720.03,5,144,2560.03
+2024-12-28 00:00:00,Airport,Electronics,Laptop,14,9405.53,41,336,4701.53
+2024-12-05 00:00:00,Suburb,Electronics,Smartphone,17,8393.8,44,210,4823.8
+2024-09-24 00:00:00,Airport,Clothing,Jacket,20,16943.16,17,370,9543.16
+2025-01-10 00:00:00,Outlet,Clothing,Jeans,2,2035.27,21,433,1169.27
+2024-12-06 00:00:00,Suburb,Electronics,Laptop,12,5941.82,22,313,2185.82
+2024-12-31 00:00:00,Airport,Home Goods,Microwave,6,976.42,48,96,400.42
+2024-11-05 00:00:00,Mall,Clothing,Sweater,1,746.34,43,419,327.34
+2025-01-30 00:00:00,Suburb,Clothing,Jeans,19,13869.88,3,411,6060.88
+2024-12-29 00:00:00,Airport,Home Goods,Vacuum Cleaner,20,23363.82,23,472,13923.82
+2024-09-19 00:00:00,Downtown,Electronics,Smartwatch,2,1488.48,0,448,592.48
+2024-11-01 00:00:00,Outlet,Clothing,Sweater,3,1594.72,42,235,889.72
+2024-12-09 00:00:00,Suburb,Home Goods,Blender,3,758.87,7,106,440.87
+2025-01-10 00:00:00,Outlet,Electronics,Headphones,1,846.73,42,462,384.73
+2025-01-01 00:00:00,Airport,Clothing,Sneakers,7,241.93,26,16,129.93
+2025-01-28 00:00:00,Mall,Home Goods,Blender,15,6702.64,24,277,2547.64
+2025-02-24 00:00:00,Downtown,Electronics,Headphones,18,10925.19,0,394,3833.19
+2024-09-13 00:00:00,Mall,Electronics,Smartphone,17,947.41,39,23,556.41
+2025-01-23 00:00:00,Mall,Electronics,Smartphone,12,9638.54,1,462,4094.54
+2025-02-25 00:00:00,Suburb,Electronics,Laptop,17,6946.03,15,230,3036.03
+2025-02-13 00:00:00,Downtown,Home Goods,Toaster,14,3351.74,20,155,1181.74
+2024-09-05 00:00:00,Airport,Home Goods,Toaster,20,1199.44,40,38,439.44
+2024-12-27 00:00:00,Outlet,Electronics,Headphones,2,718.65,7,179,360.65
+2024-11-14 00:00:00,Outlet,Home Goods,Microwave,18,14850.07,9,420,7290.07
+2024-10-17 00:00:00,Downtown,Home Goods,Blender,14,9398.47,8,330,4778.47
+2024-12-24 00:00:00,Airport,Electronics,Headphones,6,1162.11,8,84,658.11
+2025-01-19 00:00:00,Mall,Home Goods,Vacuum Cleaner,9,6656.37,20,311,3857.37
+2025-01-19 00:00:00,Airport,Clothing,Sneakers,13,1247.01,47,51,584.01
+2024-10-05 00:00:00,Outlet,Electronics,Smartwatch,7,257.8,21,16,145.8
+2025-02-19 00:00:00,Mall,Electronics,Headphones,19,16851.55,2,392,9403.55
+2024-10-02 00:00:00,Airport,Clothing,Jacket,9,381.17,24,17,228.17
+2024-10-30 00:00:00,Outlet,Electronics,Smartphone,18,9986.12,30,336,3938.12
+2025-01-26 00:00:00,Mall,Home Goods,Microwave,5,2778.86,11,313,1213.86
+2024-10-25 00:00:00,Outlet,Home Goods,Vacuum Cleaner,12,6927.06,3,277,3603.06
+2025-01-03 00:00:00,Outlet,Home Goods,Toaster,20,22983.63,3,492,13143.63
+2024-11-14 00:00:00,Suburb,Electronics,Smartwatch,8,9248.54,10,490,5328.54
+2024-12-08 00:00:00,Suburb,Electronics,Tablet,10,4597.66,46,272,1877.66
+2025-02-16 00:00:00,Airport,Home Goods,Toaster,1,66.55,29,35,31.55
+2024-09-30 00:00:00,Downtown,Clothing,Jacket,2,1407.8,48,348,711.8
+2025-01-11 00:00:00,Outlet,Home Goods,Blender,6,3958.65,47,324,2014.65
+2024-10-02 00:00:00,Mall,Home Goods,Toaster,14,7697.38,22,278,3805.38
+2024-12-03 00:00:00,Outlet,Electronics,Smartwatch,8,4298.2,35,230,2458.2
+2024-09-14 00:00:00,Outlet,Clothing,Sweater,9,5503.29,48,256,3199.29
+2024-09-27 00:00:00,Outlet,Home Goods,Blender,10,878.82,37,57,308.82
+2024-11-07 00:00:00,Mall,Clothing,T-Shirt,15,6567.1,15,256,2727.1
+2024-12-09 00:00:00,Outlet,Electronics,Smartphone,18,1087.07,10,30,547.07
+2024-12-18 00:00:00,Mall,Clothing,T-Shirt,13,12023.02,24,490,5653.02
+2024-11-04 00:00:00,Airport,Electronics,Headphones,14,15354.09,7,469,8788.09
+2025-01-02 00:00:00,Outlet,Home Goods,Toaster,3,208.33,14,40,88.33
+2025-02-16 00:00:00,Downtown,Electronics,Tablet,3,3400.27,42,482,1954.27
+2024-10-01 00:00:00,Mall,Clothing,T-Shirt,18,15299.11,30,477,6713.11
+2024-10-26 00:00:00,Suburb,Home Goods,Microwave,14,8635.76,34,346,3791.76
+2024-09-01 00:00:00,Mall,Clothing,Sweater,1,334.8,36,169,165.8
+2024-11-10 00:00:00,Outlet,Electronics,Laptop,4,2139.96,1,271,1055.96
+2024-11-01 00:00:00,Outlet,Home Goods,Toaster,4,3565.74,31,395,1985.74
+2025-02-03 00:00:00,Suburb,Home Goods,Vacuum Cleaner,5,2188.86,23,195,1213.86
+2024-10-14 00:00:00,Outlet,Electronics,Headphones,19,3101.58,8,94,1315.58
+2024-09-21 00:00:00,Airport,Clothing,Jeans,17,12757.8,12,482,4563.8
+2025-01-31 00:00:00,Mall,Clothing,T-Shirt,18,9678.21,15,262,4962.21
+2024-11-06 00:00:00,Airport,Clothing,Jacket,8,5717.67,2,434,2245.67
+2024-09-24 00:00:00,Downtown,Electronics,Smartwatch,7,1006.81,20,94,348.81
+2024-12-11 00:00:00,Suburb,Clothing,Jacket,19,3563.88,22,118,1321.88
+2025-02-24 00:00:00,Outlet,Home Goods,Toaster,7,6482.43,16,385,3787.43
+2025-02-03 00:00:00,Mall,Electronics,Tablet,16,14582.46,0,423,7814.46
+2025-01-28 00:00:00,Airport,Electronics,Tablet,16,5128.45,46,164,2504.45
+2025-01-22 00:00:00,Outlet,Home Goods,Coffee Maker,8,2365.41,41,129,1333.41
+2024-12-06 00:00:00,Outlet,Clothing,Sneakers,5,3943.39,27,348,2203.39
+2024-09-30 00:00:00,Downtown,Electronics,Smartphone,1,720.57,46,372,348.57
+2024-10-13 00:00:00,Airport,Electronics,Laptop,16,12070.79,9,407,5558.79
+2024-12-25 00:00:00,Mall,Clothing,Sweater,10,10347.18,34,417,6177.18
+2024-11-23 00:00:00,Airport,Clothing,Sweater,6,6807.26,45,481,3921.26
+2024-12-20 00:00:00,Downtown,Clothing,Jacket,12,9697.46,2,441,4405.46
+2024-11-05 00:00:00,Downtown,Clothing,Sneakers,16,8381.42,17,323,3213.42
+2024-12-08 00:00:00,Downtown,Home Goods,Microwave,12,1050.88,44,36,618.88
+2025-01-05 00:00:00,Downtown,Electronics,Smartwatch,12,6334.1,19,285,2914.1
+2025-01-03 00:00:00,Downtown,Clothing,Sneakers,15,5983.6,48,180,3283.6
+2025-01-27 00:00:00,Airport,Clothing,Jacket,1,88.79,23,47,41.79
+2024-10-20 00:00:00,Outlet,Clothing,T-Shirt,19,518.3,17,17,195.3
+2024-09-17 00:00:00,Downtown,Electronics,Smartwatch,8,3418.23,5,195,1858.23
+2024-11-29 00:00:00,Outlet,Electronics,Smartwatch,20,2035.71,20,60,835.71
+2024-09-09 00:00:00,Mall,Electronics,Headphones,1,62.53,46,39,23.53
+2025-02-09 00:00:00,Mall,Clothing,T-Shirt,7,5624.44,45,489,2201.44
+2025-02-09 00:00:00,Mall,Home Goods,Microwave,10,3672.7,42,230,1372.7
+2024-09-17 00:00:00,Outlet,Clothing,Sweater,17,12489.6,42,332,6845.6
+2025-02-05 00:00:00,Airport,Clothing,Jacket,12,2784.61,39,98,1608.61
+2024-10-11 00:00:00,Suburb,Electronics,Tablet,3,2146.6,6,448,802.6
+2024-12-11 00:00:00,Airport,Electronics,Laptop,10,4501.69,18,214,2361.69
+2025-01-09 00:00:00,Airport,Clothing,T-Shirt,6,1079.4,45,102,467.4
+2025-02-15 00:00:00,Outlet,Clothing,Sneakers,10,8735.16,38,498,3755.16
+2024-12-30 00:00:00,Airport,Clothing,Sweater,12,4110.67,45,158,2214.67
+2024-09-08 00:00:00,Mall,Electronics,Tablet,8,6014.53,26,301,3606.53
+2024-12-06 00:00:00,Airport,Electronics,Tablet,15,1437.92,19,39,852.92
+2024-11-08 00:00:00,Suburb,Home Goods,Blender,16,16572.03,15,435,9612.03
+2025-01-12 00:00:00,Mall,Electronics,Laptop,15,3518.2,28,115,1793.2
+2024-12-31 00:00:00,Outlet,Clothing,Sneakers,4,2261.12,8,307,1033.12
+2025-02-12 00:00:00,Mall,Home Goods,Toaster,8,3714.71,9,240,1794.71
+2025-01-07 00:00:00,Suburb,Clothing,Jacket,20,10149.96,26,265,4849.96
+2025-01-12 00:00:00,Downtown,Electronics,Smartwatch,4,997.93,15,153,385.93
+2024-09-02 00:00:00,Airport,Home Goods,Vacuum Cleaner,5,5721.63,6,496,3241.63
+2024-11-02 00:00:00,Airport,Home Goods,Blender,15,14431.85,48,494,7021.85
+2025-02-24 00:00:00,Airport,Electronics,Smartwatch,13,7346.08,50,285,3641.08
+2024-12-07 00:00:00,Airport,Clothing,Jeans,18,12547.85,43,335,6517.85
+2025-02-03 00:00:00,Mall,Home Goods,Coffee Maker,17,534.33,19,14,296.33
+2024-12-03 00:00:00,Airport,Clothing,T-Shirt,18,10725.45,39,286,5577.45
+2024-12-13 00:00:00,Downtown,Electronics,Headphones,2,1601.71,19,448,705.71
+2025-02-25 00:00:00,Downtown,Home Goods,Blender,19,4507.23,27,115,2322.23
+2024-10-22 00:00:00,Downtown,Electronics,Headphones,1,1034.87,25,486,548.87
+2025-02-02 00:00:00,Outlet,Clothing,Jacket,8,3179.03,11,180,1739.03
+2024-11-04 00:00:00,Suburb,Clothing,Jeans,11,8986.05,48,477,3739.05
+2025-02-04 00:00:00,Downtown,Electronics,Tablet,13,2035.11,39,103,696.11
+2024-12-22 00:00:00,Airport,Home Goods,Blender,14,15552.69,42,473,8930.69
+2024-09-30 00:00:00,Outlet,Home Goods,Vacuum Cleaner,11,4610.26,33,173,2707.26
+2024-09-05 00:00:00,Mall,Electronics,Tablet,17,14273.29,47,455,6538.29
+2025-01-29 00:00:00,Outlet,Clothing,Sneakers,9,9001.78,17,426,5167.78
+2024-10-03 00:00:00,Mall,Clothing,T-Shirt,4,4608.27,44,466,2744.27
+2025-01-01 00:00:00,Downtown,Electronics,Smartphone,14,9646.34,40,427,3668.34
+2024-11-13 00:00:00,Mall,Home Goods,Vacuum Cleaner,3,2226.88,0,327,1245.88
+2025-02-12 00:00:00,Outlet,Home Goods,Toaster,13,7931.53,42,285,4226.53
+2025-01-29 00:00:00,Suburb,Clothing,Jeans,18,2071.72,40,66,883.72
+2024-09-16 00:00:00,Airport,Clothing,Jeans,13,7779.63,20,366,3021.63
+2024-12-10 00:00:00,Downtown,Electronics,Laptop,3,1330.11,45,265,535.11
+2025-02-16 00:00:00,Airport,Home Goods,Blender,1,306.52,28,174,132.52
+2024-12-09 00:00:00,Downtown,Electronics,Headphones,4,1161.01,32,183,429.01
+2024-09-23 00:00:00,Outlet,Electronics,Laptop,15,8330.8,45,312,3650.8
+2024-10-16 00:00:00,Outlet,Home Goods,Coffee Maker,8,4228.26,11,227,2412.26
+2024-11-10 00:00:00,Downtown,Electronics,Headphones,2,955.54,5,259,437.54
+2024-09-05 00:00:00,Suburb,Clothing,T-Shirt,3,277.71,45,58,103.71
+2025-01-07 00:00:00,Mall,Electronics,Smartphone,18,3614.72,43,96,1886.72
+2025-01-17 00:00:00,Mall,Clothing,Sneakers,16,5668.29,45,165,3028.29
+2025-01-28 00:00:00,Airport,Electronics,Laptop,10,10834.48,38,470,6134.48
+2024-09-27 00:00:00,Airport,Home Goods,Coffee Maker,6,6025.03,49,498,3037.03
+2024-10-11 00:00:00,Mall,Clothing,Jeans,3,767.71,16,135,362.71
+2024-09-12 00:00:00,Outlet,Home Goods,Microwave,7,674.38,35,61,247.38
+2024-10-23 00:00:00,Downtown,Electronics,Headphones,13,12898.37,43,406,7620.37
+2024-12-24 00:00:00,Downtown,Clothing,Jacket,10,7498.7,4,496,2538.7
+2025-02-14 00:00:00,Outlet,Home Goods,Vacuum Cleaner,19,13651.79,0,322,7533.79
+2024-10-12 00:00:00,Airport,Electronics,Smartwatch,17,17618.85,15,432,10274.85
+2024-09-12 00:00:00,Airport,Home Goods,Microwave,7,1956.18,46,130,1046.18
+2025-01-11 00:00:00,Outlet,Clothing,T-Shirt,20,2317.96,41,49,1337.96
+2024-12-03 00:00:00,Outlet,Electronics,Smartwatch,8,1053.4,47,55,613.4
+2024-12-11 00:00:00,Suburb,Electronics,Smartphone,14,12424.02,4,428,6432.02
+2024-12-07 00:00:00,Downtown,Clothing,Sweater,6,1571.16,2,119,857.16
+2025-01-01 00:00:00,Mall,Electronics,Smartwatch,11,4785.68,34,219,2376.68
+2025-02-24 00:00:00,Downtown,Home Goods,Vacuum Cleaner,8,2464.97,11,178,1040.97
+2025-01-20 00:00:00,Airport,Electronics,Smartwatch,9,3991.9,46,244,1795.9
+2024-12-24 00:00:00,Mall,Electronics,Headphones,1,597.13,17,373,224.13
+2024-10-18 00:00:00,Airport,Electronics,Smartwatch,12,10796.46,39,499,4808.46
+2024-11-27 00:00:00,Airport,Electronics,Smartphone,10,4428.68,47,281,1618.68
+2024-09-08 00:00:00,Suburb,Clothing,T-Shirt,17,9115.37,17,260,4695.37
+2025-02-11 00:00:00,Mall,Clothing,Sweater,11,6064.24,24,300,2764.24
+2024-10-20 00:00:00,Mall,Home Goods,Vacuum Cleaner,17,17656.7,18,499,9173.7
+2025-01-16 00:00:00,Outlet,Clothing,Sweater,18,18076.68,24,420,10516.68
+2024-12-08 00:00:00,Mall,Electronics,Headphones,18,15340.96,24,463,7006.96
+2024-09-05 00:00:00,Suburb,Home Goods,Coffee Maker,12,2905.53,12,156,1033.53
+2025-02-15 00:00:00,Mall,Clothing,Sneakers,7,1328.84,39,87,719.84
+2025-01-12 00:00:00,Outlet,Electronics,Smartwatch,10,9784.88,38,393,5854.88
+2025-01-31 00:00:00,Outlet,Clothing,Sneakers,15,9719.46,3,340,4619.46
+2025-01-28 00:00:00,Outlet,Clothing,Sneakers,6,3472.51,20,286,1756.51
+2024-10-24 00:00:00,Suburb,Home Goods,Blender,16,1075.53,11,34,531.53
+2024-12-30 00:00:00,Outlet,Home Goods,Coffee Maker,3,1253.79,26,233,554.79
+2024-11-30 00:00:00,Airport,Clothing,Jeans,14,1879.76,4,61,1025.76
+2025-01-27 00:00:00,Airport,Home Goods,Toaster,13,13905.67,47,473,7756.67
+2024-12-22 00:00:00,Downtown,Electronics,Tablet,16,13489.08,47,390,7249.08
+2024-10-15 00:00:00,Airport,Home Goods,Vacuum Cleaner,5,305.51,32,25,180.51
+2024-09-21 00:00:00,Outlet,Clothing,Jeans,11,7929.77,27,361,3958.77
+2024-11-04 00:00:00,Outlet,Home Goods,Coffee Maker,4,383.56,43,42,215.56
+2024-11-21 00:00:00,Suburb,Electronics,Headphones,18,10712.69,17,353,4358.69
+2024-12-10 00:00:00,Suburb,Electronics,Smartwatch,12,1197.79,2,59,489.79
+2025-02-10 00:00:00,Outlet,Home Goods,Microwave,8,2022.78,20,141,894.78
+2024-09-28 00:00:00,Mall,Clothing,Jacket,13,13804.55,41,450,7954.55
+2024-10-17 00:00:00,Airport,Clothing,Jeans,11,6673.48,35,305,3318.48
+2024-11-17 00:00:00,Mall,Home Goods,Vacuum Cleaner,11,9570.48,13,426,4884.48
+2024-09-09 00:00:00,Outlet,Home Goods,Coffee Maker,14,364.7,29,15,154.7
+2025-02-16 00:00:00,Airport,Clothing,Sneakers,13,13746.71,22,487,7415.71
+2024-09-28 00:00:00,Airport,Clothing,Sneakers,14,15578.56,14,495,8648.56
+2024-09-03 00:00:00,Outlet,Home Goods,Coffee Maker,2,1375.16,31,306,763.16
+2024-09-08 00:00:00,Mall,Clothing,T-Shirt,19,2047.83,46,49,1116.83
+2024-10-31 00:00:00,Outlet,Clothing,Jacket,18,1589.58,2,36,941.58
+2024-12-08 00:00:00,Suburb,Clothing,Sneakers,7,1988.79,20,114,1190.79
+2024-10-07 00:00:00,Airport,Clothing,Sneakers,15,5693.16,2,161,3278.16
+2024-11-28 00:00:00,Downtown,Home Goods,Toaster,8,5978.79,0,310,3498.79
+2024-10-03 00:00:00,Outlet,Home Goods,Microwave,3,1116.78,45,216,468.78
+2024-11-29 00:00:00,Suburb,Electronics,Tablet,20,10031.22,38,318,3671.22
+2025-02-12 00:00:00,Outlet,Home Goods,Microwave,4,802.53,8,82,474.53
+2024-09-26 00:00:00,Airport,Clothing,Jeans,20,17524.56,48,366,10204.56
+2024-09-18 00:00:00,Outlet,Electronics,Tablet,3,128.03,46,18,74.03
+2025-02-16 00:00:00,Suburb,Clothing,Sweater,18,3270.17,4,74,1938.17
+2024-10-21 00:00:00,Suburb,Electronics,Tablet,12,8369.73,24,423,3293.73
+2025-01-26 00:00:00,Downtown,Electronics,Headphones,4,2832.15,20,443,1060.15
+2024-10-17 00:00:00,Downtown,Electronics,Headphones,10,8443.88,30,341,5033.88
+2025-01-09 00:00:00,Airport,Electronics,Laptop,15,1497.9,11,52,717.9
+2024-12-28 00:00:00,Suburb,Clothing,Sweater,13,12446.6,33,424,6934.6
+2025-01-03 00:00:00,Mall,Clothing,Sneakers,19,10523.04,45,232,6115.04
+2025-01-22 00:00:00,Suburb,Home Goods,Microwave,12,5550.22,48,252,2526.22
+2025-01-17 00:00:00,Outlet,Home Goods,Toaster,15,5024.22,25,151,2759.22
+2025-01-10 00:00:00,Downtown,Home Goods,Blender,5,1309.25,2,136,629.25
+2025-01-20 00:00:00,Mall,Home Goods,Microwave,15,10592.93,24,351,5327.93
+2024-12-01 00:00:00,Outlet,Electronics,Laptop,4,3278.68,3,490,1318.68
+2024-09-05 00:00:00,Downtown,Home Goods,Blender,11,857.27,28,33,494.27
+2024-11-26 00:00:00,Airport,Electronics,Smartwatch,4,507.84,27,77,199.84
+2024-11-17 00:00:00,Downtown,Home Goods,Blender,7,3154.84,33,250,1404.84
+2024-10-11 00:00:00,Downtown,Home Goods,Coffee Maker,3,152.57,30,24,80.57
+2024-11-29 00:00:00,Mall,Home Goods,Blender,4,369.85,43,45,189.85
+2024-12-14 00:00:00,Mall,Home Goods,Vacuum Cleaner,3,3477.91,16,475,2052.91
+2024-10-06 00:00:00,Mall,Home Goods,Toaster,3,403.13,36,59,226.13
+2024-12-31 00:00:00,Mall,Electronics,Smartwatch,1,349.29,27,157,192.29
+2024-10-06 00:00:00,Downtown,Home Goods,Toaster,11,11738.55,42,466,6612.55
+2024-12-03 00:00:00,Suburb,Electronics,Tablet,2,1725.25,23,415,895.25
+2025-01-07 00:00:00,Outlet,Home Goods,Vacuum Cleaner,6,3118.15,10,268,1510.15
+2024-12-30 00:00:00,Mall,Home Goods,Blender,1,32.93,40,17,15.93
+2024-09-11 00:00:00,Airport,Clothing,Sweater,7,643.93,4,43,342.93
+2024-12-11 00:00:00,Mall,Electronics,Laptop,14,6485.93,10,230,3265.93
+2024-11-10 00:00:00,Mall,Home Goods,Vacuum Cleaner,10,4757.28,8,210,2657.28
+2024-09-01 00:00:00,Suburb,Electronics,Smartphone,13,6359.68,5,257,3018.68
+2024-11-29 00:00:00,Downtown,Electronics,Smartwatch,17,4516.34,40,117,2527.34
+2024-11-25 00:00:00,Outlet,Home Goods,Vacuum Cleaner,18,2842.68,48,69,1600.68
+2024-11-29 00:00:00,Mall,Electronics,Smartphone,5,1709.43,38,153,944.43
+2025-01-01 00:00:00,Airport,Home Goods,Vacuum Cleaner,14,3773.58,7,133,1911.58
+2024-11-06 00:00:00,Suburb,Electronics,Headphones,5,674.27,27,64,354.27
+2025-02-02 00:00:00,Mall,Home Goods,Blender,18,16925.88,34,482,8249.88
+2024-09-22 00:00:00,Mall,Home Goods,Vacuum Cleaner,11,5937.04,44,233,3374.04
+2025-01-09 00:00:00,Suburb,Clothing,Jeans,12,4413.91,16,156,2541.91
+2025-02-06 00:00:00,Suburb,Electronics,Laptop,8,6211.71,8,352,3395.71
+2024-12-06 00:00:00,Outlet,Electronics,Laptop,6,4561.17,21,448,1873.17
+2025-02-03 00:00:00,Airport,Home Goods,Blender,13,1948.08,38,91,765.08
+2024-09-23 00:00:00,Outlet,Home Goods,Microwave,13,1672.34,39,62,866.34
+2024-11-19 00:00:00,Suburb,Home Goods,Blender,16,17247.25,29,477,9615.25
+2025-01-09 00:00:00,Mall,Electronics,Tablet,6,1084.75,1,91,538.75
+2024-10-17 00:00:00,Downtown,Home Goods,Toaster,13,13841.36,32,448,8017.36
+2024-11-08 00:00:00,Airport,Home Goods,Toaster,12,12135.42,1,479,6387.42
+2024-09-16 00:00:00,Mall,Electronics,Laptop,4,853.76,43,124,357.76
+2024-10-23 00:00:00,Mall,Home Goods,Toaster,10,6156.37,19,273,3426.37
+2024-10-31 00:00:00,Suburb,Clothing,Jeans,15,3241.57,8,115,1516.57
+2024-10-04 00:00:00,Airport,Electronics,Tablet,1,929.92,39,373,556.92
+2024-10-03 00:00:00,Mall,Home Goods,Coffee Maker,19,5605.72,26,123,3268.72
+2024-10-14 00:00:00,Airport,Electronics,Tablet,11,7316.53,27,436,2520.53
+2024-12-24 00:00:00,Downtown,Clothing,Sneakers,20,14004.3,50,391,6184.3
+2024-09-10 00:00:00,Downtown,Clothing,Jeans,3,1439.7,36,292,563.7
+2024-12-21 00:00:00,Downtown,Electronics,Smartwatch,1,704.05,38,391,313.05
+2024-09-11 00:00:00,Airport,Home Goods,Coffee Maker,13,5339.78,6,245,2154.78
+2024-10-17 00:00:00,Mall,Clothing,Sneakers,3,729.79,31,144,297.79
+2024-12-31 00:00:00,Downtown,Clothing,Jacket,14,6514,10,195,3784
+2025-01-25 00:00:00,Downtown,Electronics,Tablet,5,2062.19,31,171,1207.19
+2024-10-16 00:00:00,Airport,Clothing,Sneakers,19,17403.04,15,389,10012.04
+2025-02-09 00:00:00,Outlet,Clothing,Jacket,1,1064.82,36,463,601.82
+2025-01-25 00:00:00,Downtown,Home Goods,Blender,17,1624.96,50,51,757.96
+2025-02-25 00:00:00,Downtown,Clothing,Jacket,10,3970.84,24,240,1570.84
+2024-12-27 00:00:00,Downtown,Home Goods,Vacuum Cleaner,15,3478.4,8,109,1843.4
+2024-09-18 00:00:00,Suburb,Electronics,Laptop,12,6417.18,31,214,3849.18
+2024-09-19 00:00:00,Suburb,Clothing,Sneakers,7,438.2,43,33,207.2
+2025-02-13 00:00:00,Airport,Electronics,Headphones,10,5652.21,25,370,1952.21
+2024-11-14 00:00:00,Mall,Clothing,Sneakers,19,2363.5,48,76,919.5
+2025-02-13 00:00:00,Outlet,Home Goods,Vacuum Cleaner,7,412.01,33,25,237.01
+2025-01-16 00:00:00,Suburb,Home Goods,Toaster,8,3221.38,39,199,1629.38
+2024-10-07 00:00:00,Mall,Home Goods,Blender,20,4850.49,39,136,2130.49
+2025-01-26 00:00:00,Suburb,Home Goods,Microwave,1,262.64,47,155,107.64
+2025-02-15 00:00:00,Suburb,Clothing,Jeans,8,3824.41,47,192,2288.41
+2024-10-27 00:00:00,Outlet,Home Goods,Coffee Maker,10,10681.07,40,433,6351.07
+2024-12-03 00:00:00,Airport,Electronics,Smartwatch,16,11660.31,5,470,4140.31
+2025-01-07 00:00:00,Outlet,Clothing,Sneakers,1,564.54,42,296,268.54
+2025-01-08 00:00:00,Downtown,Home Goods,Microwave,5,4074.99,7,441,1869.99
+2024-11-18 00:00:00,Suburb,Clothing,Sneakers,6,4235.25,11,446,1559.25
+2024-11-18 00:00:00,Outlet,Home Goods,Toaster,19,3699.41,45,116,1495.41
+2024-12-30 00:00:00,Mall,Electronics,Smartphone,11,7074.14,19,268,4126.14
+2024-10-20 00:00:00,Airport,Electronics,Tablet,7,6005.29,6,422,3051.29
+2024-12-23 00:00:00,Airport,Home Goods,Toaster,18,11004.78,41,397,3858.78
+2025-01-23 00:00:00,Airport,Clothing,T-Shirt,13,8015.43,0,406,2737.43
+2025-01-04 00:00:00,Downtown,Clothing,Sweater,11,5715.58,33,247,2998.58
+2024-12-24 00:00:00,Downtown,Clothing,T-Shirt,2,733.35,27,217,299.35
+2024-09-22 00:00:00,Downtown,Clothing,Sweater,4,3536.05,11,416,1872.05
+2024-09-11 00:00:00,Airport,Home Goods,Vacuum Cleaner,10,3913.62,23,251,1403.62
+2024-10-12 00:00:00,Mall,Clothing,Sneakers,6,5504.88,22,454,2780.88
+2024-10-17 00:00:00,Suburb,Home Goods,Coffee Maker,13,5224.1,25,174,2962.1
+2024-12-21 00:00:00,Downtown,Clothing,Jeans,17,14080.78,14,431,6753.78
+2024-11-21 00:00:00,Mall,Electronics,Tablet,14,693.12,23,32,245.12
+2024-12-28 00:00:00,Mall,Home Goods,Vacuum Cleaner,18,5855.86,43,198,2291.86
+2024-10-09 00:00:00,Airport,Electronics,Smartphone,3,163.34,39,27,82.34
+2025-02-16 00:00:00,Mall,Clothing,T-Shirt,8,1242.21,27,82,586.21
+2024-09-20 00:00:00,Downtown,Home Goods,Toaster,20,13024.48,34,373,5564.48
+2024-12-08 00:00:00,Suburb,Home Goods,Toaster,10,3618.81,5,184,1778.81
+2024-10-20 00:00:00,Downtown,Electronics,Smartwatch,11,7094.9,1,278,4036.9
+2024-12-25 00:00:00,Downtown,Home Goods,Blender,10,2804.89,47,159,1214.89
+2024-12-27 00:00:00,Downtown,Clothing,T-Shirt,2,317.81,37,81,155.81
+2025-02-04 00:00:00,Airport,Electronics,Headphones,5,2146.02,33,235,971.02
+2024-10-16 00:00:00,Mall,Electronics,Headphones,20,9990.39,29,258,4830.39
+2024-11-06 00:00:00,Mall,Home Goods,Toaster,10,2080.49,44,111,970.49
+2025-02-28 00:00:00,Downtown,Clothing,Sneakers,2,1261.08,44,356,549.08
+2025-02-21 00:00:00,Airport,Electronics,Tablet,6,2710.31,33,261,1144.31
+2024-12-03 00:00:00,Downtown,Home Goods,Vacuum Cleaner,1,362.15,8,181,181.15
+2025-02-06 00:00:00,Suburb,Home Goods,Toaster,14,6876.66,14,305,2606.66
+2024-09-02 00:00:00,Suburb,Home Goods,Coffee Maker,1,384.02,2,225,159.02
+2024-09-25 00:00:00,Mall,Electronics,Smartwatch,13,11143.75,46,368,6359.75
+2025-02-13 00:00:00,Mall,Home Goods,Vacuum Cleaner,11,3150.53,3,172,1258.53
+2024-12-10 00:00:00,Outlet,Electronics,Smartwatch,9,5406.24,49,349,2265.24
+2024-11-06 00:00:00,Suburb,Clothing,T-Shirt,17,11783.8,48,295,6768.8
+2024-12-26 00:00:00,Outlet,Clothing,Jeans,11,5028.02,50,264,2124.02
+2024-11-07 00:00:00,Outlet,Home Goods,Microwave,9,9520.06,21,444,5524.06
+2024-12-15 00:00:00,Downtown,Home Goods,Coffee Maker,12,4292.67,31,233,1496.67
+2024-12-03 00:00:00,Suburb,Electronics,Smartphone,15,587.82,7,22,257.82
+2025-01-21 00:00:00,Mall,Home Goods,Microwave,18,19752.9,45,452,11616.9
+2024-10-29 00:00:00,Mall,Electronics,Headphones,9,5266.58,13,268,2854.58
+2025-02-06 00:00:00,Outlet,Clothing,Jeans,12,14817.49,23,500,8817.49
+2024-09-12 00:00:00,Suburb,Home Goods,Toaster,8,926.87,46,67,390.87
+2024-11-06 00:00:00,Downtown,Home Goods,Toaster,1,179.64,29,113,66.64
+2024-12-30 00:00:00,Downtown,Electronics,Laptop,5,3548.49,28,354,1778.49
+2024-09-07 00:00:00,Mall,Electronics,Laptop,18,5768.99,35,189,2366.99
+2024-12-23 00:00:00,Airport,Electronics,Smartwatch,5,2803.59,17,344,1083.59
+2025-01-30 00:00:00,Airport,Electronics,Smartphone,19,6396.03,0,195,2691.03
+2025-01-12 00:00:00,Suburb,Electronics,Headphones,6,2520.96,22,206,1284.96
+2024-09-23 00:00:00,Outlet,Electronics,Smartwatch,20,4149.72,22,125,1649.72
+2025-01-04 00:00:00,Suburb,Home Goods,Microwave,19,11781.53,15,249,7050.53
+2025-01-31 00:00:00,Downtown,Home Goods,Toaster,19,11468.98,15,264,6452.98
+2025-02-02 00:00:00,Suburb,Electronics,Laptop,20,4155.97,7,127,1615.97
+2024-09-19 00:00:00,Airport,Electronics,Laptop,8,2181.96,24,133,1117.96
+2024-11-13 00:00:00,Suburb,Home Goods,Toaster,15,374.9,15,14,164.9
+2024-12-16 00:00:00,Outlet,Home Goods,Vacuum Cleaner,10,9748.06,41,481,4938.06
+2024-10-18 00:00:00,Airport,Electronics,Smartphone,4,2917.63,44,322,1629.63
+2025-02-28 00:00:00,Mall,Home Goods,Blender,16,8089.75,2,306,3193.75
+2025-01-05 00:00:00,Mall,Clothing,T-Shirt,6,1076.93,29,117,374.93
+2024-10-16 00:00:00,Airport,Clothing,Sweater,8,3612.26,21,233,1748.26
+2024-12-09 00:00:00,Mall,Electronics,Headphones,17,1850.77,30,70,660.77
+2025-02-24 00:00:00,Downtown,Home Goods,Blender,11,3238.62,5,185,1203.62
+2024-09-04 00:00:00,Outlet,Electronics,Tablet,2,1297.8,17,331,635.8
+2024-12-04 00:00:00,Downtown,Electronics,Headphones,3,1388.06,24,268,584.06
+2024-09-03 00:00:00,Suburb,Clothing,Jeans,18,12559.76,37,423,4945.76
+2025-01-21 00:00:00,Airport,Electronics,Laptop,9,2172.58,12,115,1137.58
+2025-01-12 00:00:00,Suburb,Clothing,T-Shirt,10,10711.48,46,463,6081.48
+2025-02-09 00:00:00,Downtown,Home Goods,Toaster,5,3227.76,38,278,1837.76
+2024-09-25 00:00:00,Downtown,Home Goods,Microwave,10,3252.01,47,140,1852.01
+2025-01-03 00:00:00,Outlet,Clothing,Jeans,18,4194.17,45,139,1692.17
+2025-02-03 00:00:00,Outlet,Home Goods,Coffee Maker,14,11656.11,10,340,6896.11
+2024-10-05 00:00:00,Outlet,Clothing,T-Shirt,7,2487.59,28,200,1087.59
+2025-01-23 00:00:00,Outlet,Clothing,Sneakers,4,128.61,0,16,64.61
+2025-01-13 00:00:00,Mall,Electronics,Laptop,7,1273.66,24,81,706.66
+2024-10-29 00:00:00,Mall,Clothing,Jacket,6,1004.6,31,91,458.6
+2024-10-27 00:00:00,Suburb,Home Goods,Toaster,9,6614.95,18,308,3842.95
+2025-02-07 00:00:00,Mall,Electronics,Tablet,11,2125.71,10,107,948.71
+2024-12-12 00:00:00,Outlet,Electronics,Tablet,2,1451.32,42,406,639.32
+2024-12-25 00:00:00,Outlet,Clothing,Jeans,9,4244.04,37,268,1832.04
+2025-01-28 00:00:00,Airport,Electronics,Laptop,7,4899.72,36,418,1973.72
+2024-10-30 00:00:00,Airport,Clothing,Sneakers,20,6212.98,4,199,2232.98
+2024-10-02 00:00:00,Outlet,Home Goods,Blender,4,3496.16,26,493,1524.16
+2024-09-04 00:00:00,Downtown,Electronics,Smartwatch,16,12838.71,2,347,7286.71
+2025-02-20 00:00:00,Airport,Home Goods,Vacuum Cleaner,1,410.9,42,171,239.9
+2025-02-24 00:00:00,Suburb,Clothing,Sneakers,18,4369.57,27,150,1669.57
+2024-09-15 00:00:00,Mall,Electronics,Laptop,17,13271.64,17,401,6454.64
+2024-12-22 00:00:00,Downtown,Clothing,T-Shirt,12,979.38,22,37,535.38
+2024-10-26 00:00:00,Mall,Home Goods,Microwave,9,4120.53,46,190,2410.53
+2025-02-02 00:00:00,Downtown,Home Goods,Blender,20,4685.06,10,139,1905.06
+2025-01-07 00:00:00,Outlet,Clothing,Sweater,3,959.68,34,155,494.68
+2024-12-30 00:00:00,Downtown,Clothing,T-Shirt,1,573.21,33,301,272.21
+2025-02-20 00:00:00,Outlet,Clothing,Jacket,11,4244.55,33,192,2132.55
+2024-10-30 00:00:00,Outlet,Clothing,T-Shirt,13,1414.44,11,55,699.44
+2024-12-01 00:00:00,Airport,Electronics,Headphones,14,6481.81,19,235,3191.81
+2024-12-11 00:00:00,Mall,Clothing,Sweater,18,8558.31,38,310,2978.31
+2024-11-14 00:00:00,Mall,Clothing,Sweater,10,7115.15,23,455,2565.15
+2024-11-22 00:00:00,Airport,Electronics,Headphones,11,7565.42,12,285,4430.42
+2024-12-17 00:00:00,Airport,Electronics,Headphones,19,1817.37,8,55,772.37
+2024-11-04 00:00:00,Downtown,Electronics,Laptop,10,6188.2,39,350,2688.2
+2024-12-30 00:00:00,Mall,Electronics,Laptop,5,830.13,28,109,285.13
+2025-01-03 00:00:00,Airport,Home Goods,Toaster,2,460.14,40,100,260.14
+2024-09-11 00:00:00,Downtown,Electronics,Tablet,2,894.71,20,212,470.71
+2024-10-11 00:00:00,Suburb,Home Goods,Coffee Maker,9,2253.98,49,156,849.98
+2024-11-19 00:00:00,Downtown,Clothing,Jacket,1,809.9,22,372,437.9
+2024-10-02 00:00:00,Outlet,Home Goods,Toaster,1,787.65,31,345,442.65
+2025-02-13 00:00:00,Downtown,Home Goods,Blender,14,3593.92,50,109,2067.92
+2024-10-15 00:00:00,Outlet,Electronics,Headphones,8,5362.5,28,315,2842.5
+2024-10-14 00:00:00,Airport,Electronics,Smartphone,4,2034.42,12,231,1110.42
+2024-09-20 00:00:00,Airport,Clothing,Jacket,19,14282.48,11,417,6359.48
+2024-10-03 00:00:00,Downtown,Electronics,Headphones,5,2652.27,1,274,1282.27
+2025-01-07 00:00:00,Mall,Home Goods,Blender,2,1569.3,16,400,769.3
+2024-11-12 00:00:00,Airport,Electronics,Laptop,19,9707.49,25,271,4558.49
+2025-02-10 00:00:00,Outlet,Home Goods,Blender,1,31.91,0,16,15.91
+2024-09-01 00:00:00,Airport,Home Goods,Toaster,14,12642.78,29,389,7196.78
+2024-11-26 00:00:00,Mall,Clothing,Sneakers,7,3927.58,4,226,2345.58
+2024-10-26 00:00:00,Mall,Clothing,Jeans,14,588.1,40,22,280.1
+2024-12-30 00:00:00,Outlet,Clothing,Sneakers,19,18367.52,25,465,9532.52
+2024-09-22 00:00:00,Downtown,Clothing,Sweater,6,2136,26,174,1092
+2025-02-26 00:00:00,Outlet,Clothing,Jacket,13,4847.39,24,165,2702.39
+2024-09-27 00:00:00,Airport,Home Goods,Vacuum Cleaner,16,3774.89,3,109,2030.89
+2024-09-27 00:00:00,Airport,Clothing,Sweater,7,3174.45,8,258,1368.45
+2025-01-15 00:00:00,Outlet,Clothing,Sweater,12,10423.32,44,386,5791.32
+2024-12-23 00:00:00,Airport,Home Goods,Coffee Maker,2,1589.96,39,361,867.96
+2024-12-23 00:00:00,Airport,Home Goods,Blender,7,7748.4,27,470,4458.4
+2024-12-16 00:00:00,Downtown,Electronics,Headphones,5,4465.4,19,374,2595.4
+2024-11-19 00:00:00,Airport,Electronics,Headphones,15,2829.88,10,77,1674.88
+2025-01-03 00:00:00,Airport,Home Goods,Coffee Maker,15,3785.4,12,156,1445.4
+2024-11-14 00:00:00,Downtown,Electronics,Tablet,12,428.04,45,19,200.04
+2024-09-02 00:00:00,Suburb,Home Goods,Vacuum Cleaner,9,6091.47,3,364,2815.47
+2025-01-20 00:00:00,Outlet,Electronics,Headphones,5,4309.41,13,425,2184.41
+2025-02-18 00:00:00,Suburb,Electronics,Laptop,1,191.06,38,85,106.06
+2024-10-21 00:00:00,Mall,Clothing,Sweater,13,3637.78,28,172,1401.78
+2024-11-29 00:00:00,Suburb,Electronics,Headphones,19,5112.07,6,170,1882.07
+2024-12-23 00:00:00,Suburb,Electronics,Tablet,1,278.74,16,117,161.74
+2024-10-30 00:00:00,Downtown,Clothing,T-Shirt,3,279.77,2,44,147.77
+2024-10-05 00:00:00,Airport,Clothing,Jacket,6,3714.37,25,300,1914.37
+2025-01-17 00:00:00,Airport,Clothing,Jeans,14,1535.62,38,51,821.62
+2024-09-30 00:00:00,Downtown,Home Goods,Blender,1,92.36,37,42,50.36
+2025-02-15 00:00:00,Outlet,Home Goods,Blender,7,5520.01,42,378,2874.01
+2025-02-09 00:00:00,Outlet,Electronics,Smartwatch,16,3021.13,47,89,1597.13
+2025-01-18 00:00:00,Mall,Electronics,Smartphone,12,6921.25,1,264,3753.25
+2024-12-02 00:00:00,Outlet,Clothing,Jeans,10,3945.55,41,229,1655.55
+2025-02-21 00:00:00,Downtown,Home Goods,Microwave,13,1800.44,10,62,994.44
+2025-01-06 00:00:00,Downtown,Home Goods,Coffee Maker,6,3405.7,29,256,1869.7
+2025-02-19 00:00:00,Airport,Home Goods,Toaster,2,1979.91,31,464,1051.91
+2024-12-24 00:00:00,Outlet,Home Goods,Toaster,10,1721.88,10,101,711.88
+2024-09-24 00:00:00,Downtown,Clothing,T-Shirt,13,6122.23,50,236,3054.23
+2025-02-20 00:00:00,Downtown,Home Goods,Coffee Maker,7,4415.56,39,343,2014.56
+2024-09-23 00:00:00,Suburb,Clothing,Sneakers,17,9836.89,36,321,4379.89
+2024-11-03 00:00:00,Mall,Home Goods,Toaster,19,7070.56,39,202,3232.56
+2024-09-10 00:00:00,Mall,Home Goods,Blender,19,16204.05,7,359,9383.05
+2025-02-16 00:00:00,Outlet,Home Goods,Blender,6,1421.75,12,104,797.75
+2024-10-21 00:00:00,Downtown,Electronics,Tablet,10,5948.83,17,318,2768.83
+2024-10-20 00:00:00,Airport,Home Goods,Vacuum Cleaner,6,3476.86,19,269,1862.86
+2025-02-19 00:00:00,Mall,Clothing,T-Shirt,18,9515.63,46,234,5303.63
+2025-02-17 00:00:00,Airport,Home Goods,Toaster,19,4789.54,31,112,2661.54
+2024-10-02 00:00:00,Airport,Clothing,Jacket,20,3246.67,39,77,1706.67
+2025-02-04 00:00:00,Downtown,Electronics,Laptop,12,10194.3,45,392,5490.3
+2024-12-20 00:00:00,Suburb,Home Goods,Vacuum Cleaner,6,3470.46,38,253,1952.46
+2025-01-30 00:00:00,Downtown,Electronics,Laptop,9,6262.59,37,451,2203.59
