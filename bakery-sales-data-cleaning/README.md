@@ -20,7 +20,7 @@ Microsoft Excel with VBA
 
 ## Files
 
-- `Bakery_Sales_Data_Cleaning.xlsm`: the workbook
+- `Bakery_Sales_Data_Cleaning.xlsx`: the workbook (saved without macros)
 - `vba/Module1.bas`: macro source code, readable without Excel
 - `data/`: every worksheet exported to CSV (calculated values)
 - `screenshots/`: previews of key sheets and charts
@@ -40,7 +40,7 @@ Microsoft Excel with VBA
 ## Notes
 
 - The data is sample data used to demonstrate the analysis.
-- Macro-enabled workbooks (.xlsm) need macros enabled in desktop Excel for the macros to run.
+- To run the macros, import `vba/Module1.bas` in the Excel VBA editor (Alt+F11, File > Import) and save as a macro-enabled .xlsm.
 - Screenshots were rendered with LibreOffice, which shows placeholder boxes in place of Excel slicers and timelines.
 
 [Back to portfolio](../README.md)
