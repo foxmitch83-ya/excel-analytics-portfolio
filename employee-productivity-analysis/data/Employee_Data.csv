@@ -1,0 +1,101 @@
+Employee ID,Employee Name,Department,Projects Completed,Hours Worked per Week,Bonus Earned,Absences (Days Missed)
+1,Brian Martinez,Sales,31,34,2735.39,6
+2,Ronald Taylor,Research & Development,19,23,3079.26,9
+3,Donald Hill,IT,23,26,1150,0
+4,Richard Brown,Customer Support,4,31,2054.92,2
+5,Patricia Torres,IT,6,45,4485.67,0
+6,Sandra Campbell,Research & Development,28,47,1467.29,8
+7,Donna Baker,IT,10,32,1069.61,5
+8,Karen Flores,HR,30,57,3943.07,1
+9,Ronald Sanchez,HR,16,59,3119.78,7
+10,Michelle Perez,IT,26,21,1254.25,9
+11,Deborah Hall,Sales,45,52,1871.24,8
+12,Emily Torres,Sales,24,22,2963.58,6
+13,Daniel Mitchell,Marketing,7,31,3367.22,6
+14,Kenneth Thompson,HR,15,50,3537.22,0
+15,Nancy Lewis,HR,24,59,2150.76,0
+16,Matthew King,Sales,32,39,849.03,4
+17,Jennifer Torres,HR,50,39,3915.38,7
+18,Deborah Allen,Sales,43,58,4350.12,8
+19,Susan Carter,Marketing,3,24,1280.34,6
+20,Jennifer Hill,HR,33,41,3729.47,4
+21,Sarah Allen,Research & Development,2,52,926.4,4
+22,Karen Moore,IT,39,51,4790.52,4
+23,Deborah White,IT,8,53,1394.92,4
+24,Ashley Rodriguez,Sales,30,22,2201.95,2
+25,Ashley Young,Customer Support,16,42,3971.86,10
+26,Melissa Baker,IT,22,42,2187.79,7
+27,John Young,Customer Support,5,52,4574.76,7
+28,Donald Lee,IT,29,44,1094.73,9
+29,Robert Lopez,HR,33,33,1778.38,7
+30,Richard Williams,Customer Support,1,30,4807.82,10
+31,Matthew Torres,Marketing,20,52,956.18,1
+32,Kevin Johnson,Sales,27,27,1146.14,4
+33,Donna Garcia,Sales,47,40,3305.65,9
+34,Michael Davis,IT,18,30,2888.04,0
+35,Thomas Green,Marketing,15,42,3864.09,1
+36,Mark Miller,HR,42,56,2993.69,4
+37,Deborah Green,Sales,9,49,2123.89,6
+38,Carol Allen,Customer Support,38,39,4596.75,10
+39,Charles Campbell,IT,38,31,2095.41,7
+40,Amanda Ramirez,HR,23,23,3049.14,4
+41,Jennifer Hall,IT,48,51,3813.94,8
+42,Sandra Hernandez,Sales,26,49,3758.59,4
+43,Donald Rivera,HR,13,31,3748.98,9
+44,Joseph Young,IT,48,58,2631.06,6
+45,Deborah Wright,Research & Development,43,58,1674.27,2
+46,Andrew Clark,Research & Development,11,58,3127.26,5
+47,Emily Mitchell,Research & Development,45,23,4613.93,3
+48,Kimberly Torres,Sales,38,55,3603.26,10
+49,Elizabeth Lee,Customer Support,49,58,2477.99,1
+50,Brian Walker,Marketing,48,27,2893.65,10
+51,Andrew Garcia,IT,9,24,3824.75,3
+52,Joshua Gonzalez,Research & Development,49,46,1544.87,3
+53,Kimberly Campbell,HR,46,52,4464.13,10
+54,Linda Martinez,Customer Support,6,23,1458.77,3
+55,James Rodriguez,Customer Support,22,21,4276.88,2
+56,Nancy Perez,HR,19,46,4094.87,2
+57,Daniel Rivera,Research & Development,21,22,3709.98,8
+58,Joshua Campbell,Customer Support,41,24,2908.75,6
+59,Nancy Garcia,Research & Development,18,57,2320.19,1
+60,Stephanie Perez,HR,29,45,4769.19,10
+61,David Wright,Sales,15,54,4048.39,3
+62,David Taylor,Sales,20,56,3440.1,7
+63,Kevin Thompson,Sales,50,36,687.27,0
+64,Donna Baker,IT,36,60,1666.8,5
+65,Lisa Mitchell,Research & Development,49,54,1558.22,9
+66,Emily Mitchell,HR,26,55,4249.13,7
+67,Steven Garcia,Customer Support,49,46,866.77,1
+68,Emily Lopez,Sales,10,33,3056.62,6
+69,Daniel White,Marketing,49,29,699.12,6
+70,Kevin Lee,IT,43,38,4191.08,8
+71,Brian Clark,Marketing,16,58,4182.24,7
+72,Mark Carter,Customer Support,19,59,3273.09,4
+73,Michelle Smith,IT,42,58,2903.95,4
+74,Joseph Gonzalez,Sales,19,20,4825.6,7
+75,Robert Rodriguez,Research & Development,5,55,2767.88,1
+76,Joshua Bradshaw,Customer Support,27,37,1086.38,4
+77,Emily Adams,Research & Development,48,46,3377.16,6
+78,Joshua Scott,Marketing,48,30,2128.4,7
+79,Jessica Thomas,Sales,10,41,4615.21,9
+80,Dorothy Lopez,HR,40,42,4459.16,5
+81,Thomas Jones,Marketing,14,42,1572.59,1
+82,Edward Garcia,Sales,34,32,2438.35,5
+83,Paul Williams,Sales,1,20,3600.87,3
+84,Sarah Wilson,Research & Development,19,32,1766.64,7
+85,John Young,IT,42,36,1063.72,5
+86,Brian Jones,Research & Development,29,26,1199.58,1
+87,Donald Wilson,Sales,20,23,1118.98,3
+88,Thomas Lopez,HR,13,36,2946.37,6
+89,Mark Rivera,IT,43,28,1678.52,6
+90,Nancy Hernandez,HR,41,23,2927.87,9
+91,Ashley Rodriguez,Customer Support,28,49,1382.38,5
+92,John Taylor,Research & Development,18,47,4253.37,1
+93,Thomas Walker,HR,7,39,2610.55,9
+94,Joshua Lee,Customer Support,39,26,1435.21,4
+95,Joshua Hall,IT,38,59,1300.27,3
+96,David Thomas,HR,19,47,3155.02,2
+97,Robert Perez,Marketing,44,30,2442.57,9
+98,Patricia Nelson,Sales,18,47,3528.8,5
+99,Kenneth Rodriguez,Research & Development,40,30,4704.28,1
+100,Sandra Roberts,Customer Support,42,22,2974.59,1
