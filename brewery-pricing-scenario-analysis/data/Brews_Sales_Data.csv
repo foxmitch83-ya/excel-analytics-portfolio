@@ -1,0 +1,103 @@
+,,,,,,,
+#VALUE BREWS Dales Data 2/14/25 - Morning Shift,,,,,,,
+Transaction Date,Day of Week,Product,Quantity,Unit Price,Total Sale,Payment Method,Location
+2025-02-14 00:00:00,Sunday,Macchiato,2,5.5,11,Mobile,Scottsdale
+2025-02-14 00:00:00,Thursday,Drip Coffee,1,3,3,Mobile,Chandler
+2025-02-14 00:00:00,Saturday,Drip Coffee,3,3,9,Cash,Chandler
+2025-02-14 00:00:00,Saturday,Drip Coffee,2,3,6,Mobile,Mesa
+2025-02-14 00:00:00,Monday,Drip Coffee,3,3,9,Cash,Mesa
+2025-02-14 00:00:00,Friday,Latte,2,6,12,Cash,Scottsdale
+2025-02-14 00:00:00,Sunday,Macchiato,1,5.5,5.5,Card,Scottsdale
+2025-02-14 00:00:00,Thursday,Macchiato,2,5.5,11,Cash,Mesa
+2025-02-14 00:00:00,Monday,Drip Coffee,2,3,6,Card,Scottsdale
+2025-02-14 00:00:00,Friday,Latte,1,6,6,Cash,Chandler
+2025-02-14 00:00:00,Monday,Macchiato,3,5.5,16.5,Cash,Mesa
+2025-02-14 00:00:00,Sunday,Drip Coffee,3,3,9,Cash,Chandler
+2025-02-14 00:00:00,Monday,Macchiato,2,5.5,11,Card,Tempe
+2025-02-14 00:00:00,Sunday,Macchiato,1,5.5,5.5,Cash,Mesa
+2025-02-14 00:00:00,Saturday,Latte,1,6,6,Card,Chandler
+2025-02-14 00:00:00,Wednesday,Macchiato,1,5.5,5.5,Cash,Chandler
+2025-02-14 00:00:00,Tuesday,Macchiato,2,5.5,11,Card,Tempe
+2025-02-14 00:00:00,Monday,Latte,1,6,6,Mobile,Tempe
+2025-02-14 00:00:00,Monday,Macchiato,2,5.5,11,Mobile,Scottsdale
+2025-02-14 00:00:00,Friday,Latte,2,6,12,Card,Mesa
+2025-02-14 00:00:00,Monday,Drip Coffee,2,3,6,Card,Chandler
+2025-02-14 00:00:00,Wednesday,Macchiato,1,5.5,5.5,Card,Scottsdale
+2025-02-14 00:00:00,Friday,Latte,3,6,18,Cash,Phoenix
+2025-02-14 00:00:00,Tuesday,Macchiato,2,5.5,11,Mobile,Chandler
+2025-02-14 00:00:00,Monday,Latte,1,6,6,Cash,Chandler
+2025-02-14 00:00:00,Saturday,Latte,2,6,12,Mobile,Chandler
+2025-02-14 00:00:00,Sunday,Latte,2,6,12,Card,Tempe
+2025-02-14 00:00:00,Thursday,Latte,1,6,6,Cash,Phoenix
+2025-02-14 00:00:00,Saturday,Macchiato,2,5.5,11,Mobile,Mesa
+2025-02-14 00:00:00,Monday,Macchiato,3,5.5,16.5,Card,Mesa
+2025-02-14 00:00:00,Friday,Drip Coffee,3,3,9,Mobile,Scottsdale
+2025-02-14 00:00:00,Saturday,Latte,1,6,6,Mobile,Mesa
+2025-02-14 00:00:00,Tuesday,Macchiato,1,5.5,5.5,Cash,Tempe
+2025-02-14 00:00:00,Wednesday,Latte,2,6,12,Cash,Chandler
+2025-02-14 00:00:00,Friday,Latte,3,6,18,Card,Scottsdale
+2025-02-14 00:00:00,Wednesday,Macchiato,2,5.5,11,Cash,Mesa
+2025-02-14 00:00:00,Sunday,Drip Coffee,3,3,9,Card,Tempe
+2025-02-14 00:00:00,Thursday,Macchiato,2,5.5,11,Card,Phoenix
+2025-02-14 00:00:00,Sunday,Drip Coffee,3,3,9,Mobile,Phoenix
+2025-02-14 00:00:00,Monday,Drip Coffee,3,3,9,Cash,Phoenix
+2025-02-14 00:00:00,Saturday,Latte,1,6,6,Cash,Scottsdale
+2025-02-14 00:00:00,Saturday,Latte,1,6,6,Card,Chandler
+2025-02-14 00:00:00,Thursday,Macchiato,3,5.5,16.5,Card,Tempe
+2025-02-14 00:00:00,Tuesday,Drip Coffee,3,3,9,Cash,Chandler
+2025-02-14 00:00:00,Thursday,Drip Coffee,2,3,6,Mobile,Tempe
+2025-02-14 00:00:00,Tuesday,Latte,3,6,18,Cash,Mesa
+2025-02-14 00:00:00,Friday,Macchiato,1,5.5,5.5,Cash,Scottsdale
+2025-02-14 00:00:00,Wednesday,Macchiato,1,5.5,5.5,Card,Mesa
+2025-02-14 00:00:00,Wednesday,Macchiato,2,5.5,11,Mobile,Mesa
+2025-02-14 00:00:00,Friday,Latte,2,6,12,Cash,Tempe
+2025-02-14 00:00:00,Monday,Latte,1,6,6,Card,Mesa
+2025-02-14 00:00:00,Thursday,Latte,3,6,18,Cash,Scottsdale
+2025-02-14 00:00:00,Wednesday,Macchiato,2,5.5,11,Cash,Phoenix
+2025-02-14 00:00:00,Wednesday,Macchiato,3,5.5,16.5,Card,Chandler
+2025-02-14 00:00:00,Monday,Latte,1,6,6,Mobile,Scottsdale
+2025-02-14 00:00:00,Monday,Macchiato,1,5.5,5.5,Mobile,Scottsdale
+2025-02-14 00:00:00,Wednesday,Macchiato,3,5.5,16.5,Mobile,Tempe
+2025-02-14 00:00:00,Thursday,Drip Coffee,3,3,9,Mobile,Phoenix
+2025-02-14 00:00:00,Friday,Latte,1,6,6,Mobile,Scottsdale
+2025-02-14 00:00:00,Wednesday,Drip Coffee,2,3,6,Cash,Mesa
+2025-02-14 00:00:00,Tuesday,Drip Coffee,1,3,3,Mobile,Scottsdale
+2025-02-14 00:00:00,Friday,Macchiato,2,5.5,11,Card,Scottsdale
+2025-02-14 00:00:00,Saturday,Latte,3,6,18,Cash,Phoenix
+2025-02-14 00:00:00,Thursday,Drip Coffee,1,3,3,Card,Mesa
+2025-02-14 00:00:00,Tuesday,Latte,1,6,6,Cash,Phoenix
+2025-02-14 00:00:00,Saturday,Macchiato,1,5.5,5.5,Cash,Scottsdale
+2025-02-14 00:00:00,Wednesday,Macchiato,3,5.5,16.5,Cash,Chandler
+2025-02-14 00:00:00,Sunday,Macchiato,2,5.5,11,Card,Tempe
+2025-02-14 00:00:00,Friday,Drip Coffee,3,3,9,Mobile,Scottsdale
+2025-02-14 00:00:00,Tuesday,Drip Coffee,3,3,9,Card,Mesa
+2025-02-14 00:00:00,Saturday,Latte,3,6,18,Cash,Phoenix
+2025-02-14 00:00:00,Thursday,Drip Coffee,1,3,3,Cash,Mesa
+2025-02-14 00:00:00,Monday,Drip Coffee,1,3,3,Mobile,Tempe
+2025-02-14 00:00:00,Monday,Latte,2,6,12,Mobile,Chandler
+2025-02-14 00:00:00,Friday,Macchiato,3,5.5,16.5,Mobile,Tempe
+2025-02-14 00:00:00,Friday,Macchiato,1,5.5,5.5,Cash,Chandler
+2025-02-14 00:00:00,Thursday,Latte,1,6,6,Mobile,Scottsdale
+2025-02-14 00:00:00,Sunday,Latte,2,6,12,Card,Scottsdale
+2025-02-14 00:00:00,Saturday,Macchiato,2,5.5,11,Mobile,Scottsdale
+2025-02-14 00:00:00,Monday,Latte,2,6,12,Card,Phoenix
+2025-02-14 00:00:00,Wednesday,Drip Coffee,3,3,9,Card,Chandler
+2025-02-14 00:00:00,Wednesday,Drip Coffee,2,3,6,Card,Tempe
+2025-02-14 00:00:00,Wednesday,Drip Coffee,1,3,3,Mobile,Tempe
+2025-02-14 00:00:00,Saturday,Drip Coffee,1,3,3,Cash,Tempe
+2025-02-14 00:00:00,Sunday,Drip Coffee,2,3,6,Card,Tempe
+2025-02-14 00:00:00,Sunday,Latte,1,6,6,Card,Phoenix
+2025-02-14 00:00:00,Wednesday,Drip Coffee,2,3,6,Card,Chandler
+2025-02-14 00:00:00,Sunday,Drip Coffee,1,3,3,Cash,Phoenix
+2025-02-14 00:00:00,Wednesday,Macchiato,2,5.5,11,Mobile,Phoenix
+2025-02-14 00:00:00,Tuesday,Latte,2,6,12,Cash,Chandler
+2025-02-14 00:00:00,Saturday,Drip Coffee,2,3,6,Mobile,Tempe
+2025-02-14 00:00:00,Tuesday,Drip Coffee,3,3,9,Mobile,Chandler
+2025-02-14 00:00:00,Thursday,Latte,3,6,18,Card,Phoenix
+2025-02-14 00:00:00,Saturday,Latte,2,6,12,Mobile,Phoenix
+2025-02-14 00:00:00,Sunday,Macchiato,2,5.5,11,Card,Phoenix
+2025-02-14 00:00:00,Sunday,Macchiato,1,5.5,5.5,Card,Tempe
+2025-02-14 00:00:00,Monday,Macchiato,3,5.5,16.5,Mobile,Chandler
+2025-02-14 00:00:00,Sunday,Latte,3,6,18,Mobile,Scottsdale
+2025-02-14 00:00:00,Wednesday,Macchiato,3,5.5,16.5,Cash,Phoenix
+2025-02-14 00:00:00,Saturday,Drip Coffee,3,3,9,Mobile,Chandler

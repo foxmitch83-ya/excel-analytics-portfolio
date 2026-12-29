@@ -1,0 +1,13 @@
+,,,,,,,,
+,Scenario Summary,,,,,,,
+,,,Current Values:,5.33,4,3.5,5,4.5
+,,,,,,,,
+,Changing Cells:,,,,,,,
+,,$B$3,4.5,5.33,4,3.5,5,4.5
+,,$B$4,1200,1500,2000,1800,1800,1200
+,,$B$8,750,800,1000,700,600,750
+,Result Cells:,,,,,,,
+,,$B$19,2450,4995,4800,3400,6200,2450
+,Notes:  Current Values column represents values of changing cells at,,,,,,,
+,time Scenario Summary Report was created.  Changing cells for each,,,,,,,
+,scenario are highlighted in gray.,,,,,,,
