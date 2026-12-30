@@ -21,6 +21,7 @@ A collection of portfolio projects in Microsoft Excel covering dashboards, Pivot
 | [Bakery Customer Purchase Analysis](bakery-customer-purchase-analysis/) | Customer and purchase totals by product, year, and size | Excel parsing, COUNTIFS, lookups |
 | [Bakery Sales Data Cleaning & Formulas](bakery-sales-data-cleaning/) | Cleaning messy records and category summaries | Excel text/date formulas, lookups, VBA |
 | [Planetary Habitability Model](planetary-habitability-model/) | Multi-step model testing habitability conditions for 30 star systems | Excel formulas, structured tables, validation |
+| [Planetary Measurements and Classification](planetary-measurements-and-classification/) | Linked stellar and planetary calculations with habitability reference notes, star classes, planet types, and light spectrum | Excel formulas, structured tables, charts, VBA |
 
 ### Modeling and forecasting
 
